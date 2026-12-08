@@ -15,7 +15,7 @@ Full-stack implementation of a memory-aware conversational AI workspace using Re
   - create
   - rename
   - search by content/title
-  - pin
+  - pin 
   - delete
   - export Markdown
   - export PDF
